@@ -5,9 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Andrés Rafael — Growth Manager</title>
 <meta name="description" content="Portfolio of Andrés Rafael: Growth Manager focused on fintech, automation, and AI.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/Hardcover.otf" as="font" type="font/otf" crossorigin>
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -17,6 +15,7 @@
 </div>
 
 <nav class="site-nav">
+  <span aria-hidden="true"></span>
   <ul class="nav-links">
     <li><a href="#about" data-i18n="nav.about">About</a></li>
     <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
@@ -24,108 +23,166 @@
   </ul>
   <div class="nav-right">
     <button class="lang-btn" id="lang-toggle" type="button" aria-label="Cambiar a español" title="Cambiar a español">
-      <svg class="lang-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg>
       <span data-lang="en" class="is-active">EN</span><span class="lang-sep">/</span><span data-lang="es">ES</span>
     </button>
-    <a class="btn nav-cta" href="#contact" data-i18n="nav.cta">Talk →</a>
+    <a class="btn btn-light" href="#contact" data-i18n="nav.cta">Talk →</a>
   </div>
 </nav>
 
 <main id="top">
-  <section class="hero">
-    <div class="hero-media">
-      <img class="hero-carousel-slide is-active" src="assets/hero/wallbit-demo.jpg" alt="Presenting Wallbit's product on stage at a conference" data-i18n-alt="hero.alt">
-      <div class="hero-media-gradient"></div>
-    </div>
-    <div class="hero-content">
-      <h1 class="sr-only">Andrés Rafael — Growth Manager</h1>
-      <h2 class="pixel-heading hero-heading" style="margin: 0 0 24px;">GROWTH MANAGER</h2>
-      <p class="hero-sub" data-i18n="hero.sub">As Growth Manager at Wallbit (YC W23), I contribute to analyzing support
-        metrics, resolving customer issues, and enhancing product features.</p>
-      <div class="hero-cta-row" style="margin-top: 28px;">
-        <a class="btn" href="#projects" data-i18n="hero.cta">Projects →</a>
+  <!-- HERO · dark + gradient 01 -->
+  <section class="hero dark">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="label hero-in" data-i18n="hero.index">Portfolio 2026</p>
+        <h1 class="hero-name hero-in">Andrés<br>Rafael</h1>
+        <p class="hero-sub hero-in" data-i18n="hero.sub">As Growth Manager at Wallbit (YC W23), I contribute to analyzing support metrics, resolving customer issues, and enhancing product features.</p>
+        <div class="hero-actions hero-in">
+          <a class="btn btn-light" href="#projects" data-i18n="hero.cta">Projects ↓</a>
+          <a class="btn btn-ghost" href="#contact" data-i18n="contact.cta">Send an email →</a>
+        </div>
       </div>
+
+      <figure class="story-card hero-in">
+        <img src="assets/photos/profile.jpg" alt="Portrait of Andrés Rafael" data-i18n-alt="hero.alt" fetchpriority="high">
+        <div class="story-blur" aria-hidden="true"></div>
+        <div class="story-frame" aria-hidden="true"></div>
+        <figcaption class="story-text">Andrés Rafael<br>Bolivia<br>Growth Manager</figcaption>
+      </figure>
     </div>
   </section>
 
-  <section class="section wrap" id="about">
-    <h2 class="pixel-heading section-heading" data-i18n="about.heading">Growth Hacking
-As a Way</h2>
-    <p class="section-body" data-i18n="about.body">
-      I contribute to analyzing support metrics, resolving customer issues, enhancing product
-      features, collaborating with influencers, and improving user onboarding. I leverage my
-      skills in growth marketing and product ownership to optimize customer experiences.
-    </p>
-    <div class="stat-grid">
-      <div class="stat"><div class="stat-label" data-i18n="stat.role">Role</div><div class="stat-value">Growth Manager</div></div>
-      <div class="stat"><div class="stat-label" data-i18n="stat.stack">Stack</div><div class="stat-value">Claude Code</div></div>
-      <div class="stat"><div class="stat-label" data-i18n="stat.location">Location</div><div class="stat-value" data-i18n="stat.locationValue">Bolivia · Remote</div></div>
-      <div class="stat"><div class="stat-label" data-i18n="stat.availability">Availability</div><div class="stat-value" data-i18n="stat.availabilityValue">Full-time</div></div>
-      <div class="stat"><div class="stat-label" data-i18n="stat.sector">Sector</div><div class="stat-value" data-i18n="stat.sectorValue">Fintech · AI</div></div>
-      <div class="stat"><div class="stat-label" data-i18n="stat.from">From</div><div class="stat-value">2023</div></div>
+  <div class="marquee dark" aria-hidden="true">
+    <div class="marquee-track">
+      <img src="assets/logos/wallbit-white.png" alt="" class="lg-w"><img src="assets/logos/bnb.png" alt="" class="lg-b"><img src="assets/logos/banco-bisa.png" alt="" class="lg-b"><img src="assets/logos/ucb.png" alt="" class="lg-c"><img src="assets/logos/icco.png" alt="" class="lg-c"><img src="assets/logos/wallbit-white.png" alt="" class="lg-w"><img src="assets/logos/bnb.png" alt="" class="lg-b"><img src="assets/logos/banco-bisa.png" alt="" class="lg-b"><img src="assets/logos/ucb.png" alt="" class="lg-c"><img src="assets/logos/icco.png" alt="" class="lg-c"><img src="assets/logos/wallbit-white.png" alt="" class="lg-w"><img src="assets/logos/bnb.png" alt="" class="lg-b"><img src="assets/logos/banco-bisa.png" alt="" class="lg-b"><img src="assets/logos/ucb.png" alt="" class="lg-c"><img src="assets/logos/icco.png" alt="" class="lg-c">
+      <img src="assets/logos/wallbit-white.png" alt="" class="lg-w"><img src="assets/logos/bnb.png" alt="" class="lg-b"><img src="assets/logos/banco-bisa.png" alt="" class="lg-b"><img src="assets/logos/ucb.png" alt="" class="lg-c"><img src="assets/logos/icco.png" alt="" class="lg-c"><img src="assets/logos/wallbit-white.png" alt="" class="lg-w"><img src="assets/logos/bnb.png" alt="" class="lg-b"><img src="assets/logos/banco-bisa.png" alt="" class="lg-b"><img src="assets/logos/ucb.png" alt="" class="lg-c"><img src="assets/logos/icco.png" alt="" class="lg-c"><img src="assets/logos/wallbit-white.png" alt="" class="lg-w"><img src="assets/logos/bnb.png" alt="" class="lg-b"><img src="assets/logos/banco-bisa.png" alt="" class="lg-b"><img src="assets/logos/ucb.png" alt="" class="lg-c"><img src="assets/logos/icco.png" alt="" class="lg-c">
+    </div>
+  </div>
+
+  <!-- ABOUT · light -->
+  <section class="section light" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="label"><span data-i18n="nav.about">About</span></span>
+      </div>
+      <div class="about-grid">
+        <h2 class="display reveal" data-i18n="about.heading">Growth hacking<br><span class="grad">as a way</span></h2>
+        <p class="body-lg reveal" data-i18n="about.body">I analyze support metrics, resolving customer issues, enhancing product features, collaborating with influencers, and improving user onboarding. I leverage my skills in growth marketing and product ownership.</p>
+      </div>
+      <dl class="stat-grid">
+        <div class="stat reveal"><dt class="label" data-i18n="stat.role">Role</dt><dd>Growth Manager</dd></div>
+        <div class="stat reveal"><dt class="label" data-i18n="stat.location">Location</dt><dd data-i18n="stat.locationValue">Bolivia · Remote</dd></div>
+        <div class="stat reveal"><dt class="label" data-i18n="stat.availability">Availability</dt><dd data-i18n="stat.availabilityValue">Full-time</dd></div>
+        <div class="stat stat-wide reveal"><dt class="label" data-i18n="stat.stack">Stack</dt><dd>Claude Code · Grok bot · HubSpot · n8n</dd></div>
+        <div class="stat reveal"><dt class="label" data-i18n="stat.sector">Sector</dt><dd data-i18n="stat.sectorValue">Fintech · Banking</dd></div>
+      </dl>
     </div>
   </section>
 
-  <section class="section wrap" id="projects">
-    <h2 class="pixel-heading section-heading" data-i18n="projects.heading">Projects</h2>
-    <div class="card-grid">
-      <article class="card">
-        <div class="card-head-row">
-          <span class="card-tag" data-i18n="card1.tag">FINTECH · PRODUCTION</span>
-        </div>
-        <h3 class="card-title"><a href="https://www.wallbit.io/en" target="_blank" rel="noopener noreferrer"><img class="card-logo" src="assets/logos/wallbit.png" alt="Wallbit"></a></h3>
-        <p class="card-desc" data-i18n="card1.desc">Within one year we achieve:<br>218,000 installs<br>97,000 KYC success<br>19,000 first deposits</p>
-        <ul class="card-list">
-          <li><span data-i18n="card1.l1">Influencers Marketing</span> <span class="arrow">→</span></li>
-          <li><span data-i18n="card1.l2">CRM Management</span> <span class="arrow">→</span></li>
-          <li><span data-i18n="card1.l3">Media Content</span> <span class="arrow">→</span></li>
-        </ul>
-      </article>
-      <article class="card">
-        <div class="card-head-row">
-          <span class="card-tag" data-i18n="card2.tag">BANKING · AUTOMATION</span>
-        </div>
-        <h3 class="card-title"><a href="https://www.bnb.com.bo/PortalBNB/" target="_blank" rel="noopener noreferrer"><img class="card-logo" src="assets/logos/bnb.png" alt="BNB — Banco Nacional de Bolivia"></a></h3>
-        <p class="card-desc" data-i18n="card2.desc">Automated processes with Excel (-14% time), data with Python (+7.5% decisions), PowerBI dashboards (25 ops), and 5 institutional offers.</p>
-        <ul class="card-list">
-          <li><span data-i18n="card2.l1">Excel Automation</span> <span class="arrow">→</span></li>
-          <li><span data-i18n="card2.l2">Tracking trades in Python</span> <span class="arrow">→</span></li>
-          <li><span data-i18n="card2.l3">PowerBI dashboards</span> <span class="arrow">→</span></li>
-        </ul>
-      </article>
-      <article class="card">
-        <div class="card-head-row">
-          <span class="card-tag" data-i18n="card3.tag">BANKING · DATA SCIENCE</span>
-        </div>
-        <h3 class="card-title"><a href="https://www.bisa.com/home" target="_blank" rel="noopener noreferrer"><img class="card-logo" src="assets/logos/banco-bisa.png" alt="Banco Bisa"></a></h3>
-        <p class="card-desc" data-i18n="card3.desc">Coordinated Scrum for data science teams, redesigned PowerBI (-5% inquiries), and analyzed Python models (+21% client segmentation).</p>
-        <ul class="card-list">
-          <li><span data-i18n="card3.l1">CRISP-DM methodology</span> <span class="arrow">→</span></li>
-          <li><span data-i18n="card3.l2">PowerBI Dashboards</span> <span class="arrow">→</span></li>
-          <li><span data-i18n="card3.l3">Credit scoring model automation</span> <span class="arrow">→</span></li>
-        </ul>
-      </article>
+  <!-- FIELD · dark gallery of storytelling frames -->
+  <section class="section dark field" id="field">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="label"><span data-i18n="field.label">In the field</span></span>
+      </div>
+      <h2 class="display reveal" data-i18n="field.heading">Talks, workshops <span class="grad">&amp; community</span></h2>
+    </div>
+    <div class="field-track reveal" tabindex="0" aria-label="Photo gallery">
+      <figure class="frame-card"><img loading="lazy" src="assets/photos/auditorium.jpg" alt="Speaking to a full auditorium at AWS Community Day" data-i18n-alt="field.a1"><span class="frame-line"></span><figcaption>AWS Community Day<br>Santa Cruz</figcaption></figure>
+      <figure class="frame-card"><img loading="lazy" src="assets/photos/podium.jpg" alt="On stage at the podium" data-i18n-alt="field.a6"><span class="frame-line"></span><figcaption data-i18n="field.c6">On stage<br>Product keynote</figcaption></figure>
+      <figure class="frame-card"><img loading="lazy" src="assets/photos/demo.jpg" alt="Live product demo on stage" data-i18n-alt="field.a2"><span class="frame-line"></span><figcaption data-i18n="field.c2">Product demo<br>On stage</figcaption></figure>
+      <figure class="frame-card"><img loading="lazy" src="assets/photos/talk.jpg" alt="Giving a talk about global accounts" data-i18n-alt="field.a3"><span class="frame-line"></span><figcaption data-i18n="field.c3">Talk<br>Fintech for remote workers</figcaption></figure>
+      <figure class="frame-card"><img loading="lazy" src="assets/photos/community.jpg" alt="Team photo at AWS Community Day Bolivia" data-i18n-alt="field.a7" style="object-position:30% center"><span class="frame-line"></span><figcaption data-i18n="field.c7">Community<br>AWS Community Day Bolivia</figcaption></figure>
+      <figure class="frame-card"><img loading="lazy" src="assets/photos/workshop.jpg" alt="Helping a team during a hands-on workshop" data-i18n-alt="field.a4" style="object-position:60% center"><span class="frame-line"></span><figcaption data-i18n="field.c4">Workshop<br>Hands-on with builders</figcaption></figure>
+      <figure class="frame-card"><img loading="lazy" src="assets/photos/mentoring.jpg" alt="Mentoring developers at their laptops" data-i18n-alt="field.a8" style="object-position:35% center"><span class="frame-line"></span><figcaption data-i18n="field.c8">Mentoring<br>Side by side with devs</figcaption></figure>
+      <figure class="frame-card"><img loading="lazy" src="assets/photos/team.jpg" alt="Team photo in matching jerseys" data-i18n-alt="field.a9"><span class="frame-line"></span><figcaption data-i18n="field.c9">Team<br>The crew</figcaption></figure>
+      <figure class="frame-card"><img loading="lazy" src="assets/photos/reading.jpg" alt="Book, coffee and laptop on a work morning" data-i18n-alt="field.a10" style="object-position:50% 60%"><span class="frame-line"></span><figcaption data-i18n="field.c10">Reading<br>Coffee &amp; strategy</figcaption></figure>
+      <figure class="frame-card"><img loading="lazy" src="assets/photos/remote.jpg" alt="Laptop and coffee at a coworking space" data-i18n-alt="field.a5"><span class="frame-line"></span><figcaption data-i18n="field.c5">Remote<br>Working from Bolivia</figcaption></figure>
     </div>
   </section>
 
-  <section class="section wrap" id="contact">
-    <h2 class="pixel-heading section-heading" data-i18n="contact.heading">Let's talk?</h2>
-    <p class="section-body" data-i18n="contact.body">For proposals, projects, or questions — reach out.</p>
-    <div class="contact-row">
-      <a class="btn" href="mailto:andres.111.art@gmail.com" data-i18n="contact.cta">Send an email →</a>
+  <!-- PROJECTS · light -->
+  <section class="section light" id="projects">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="label"><span data-i18n="projects.label">Selected work</span></span>
+      </div>
+      <h2 class="display display-xl reveal" data-i18n="projects.heading">Projects</h2>
+
+      <ol class="work-list">
+        <li class="work reveal">
+          <a class="work-link" href="https://www.wallbit.io/en" target="_blank" rel="noopener noreferrer">
+            <span class="work-idx">01</span>
+            <span class="work-name">Wallbit</span>
+            <span class="work-tag label" data-i18n="card1.tag">FINTECH · GROWTH</span>
+            <span class="work-arrow" aria-hidden="true">↗</span>
+          </a>
+          <div class="work-body">
+            <p class="work-desc" data-i18n="card1.desc">Growth at Wallbit YC W23 for remote workers in Latam: influencer campaigns, ads, B2B workshops, and video content.</p>
+            <ul class="chips">
+              <li data-i18n="card1.l1">Influencers Marketing</li>
+              <li data-i18n="card1.l2">CRM Management</li>
+              <li data-i18n="card1.l3">Media Content</li>
+            </ul>
+          </div>
+        </li>
+        <li class="work reveal">
+          <a class="work-link" href="https://www.bnb.com.bo/PortalBNB/" target="_blank" rel="noopener noreferrer">
+            <span class="work-idx">02</span>
+            <span class="work-name">BNB</span>
+            <span class="work-tag label" data-i18n="card2.tag">BANKING · AUTOMATION</span>
+            <span class="work-arrow" aria-hidden="true">↗</span>
+          </a>
+          <div class="work-body">
+            <p class="work-desc" data-i18n="card2.desc">Automated processes with Excel (-14% time), data with Python (+7.5% decisions), PowerBI dashboards (25 ops), and 5 institutional offers.</p>
+            <ul class="chips">
+              <li data-i18n="card2.l1">Excel Automation</li>
+              <li data-i18n="card2.l2">Tracking trades in Python</li>
+              <li data-i18n="card2.l3">PowerBI dashboards</li>
+            </ul>
+          </div>
+        </li>
+        <li class="work reveal">
+          <a class="work-link" href="https://www.bisa.com/home" target="_blank" rel="noopener noreferrer">
+            <span class="work-idx">03</span>
+            <span class="work-name">Banco BISA</span>
+            <span class="work-tag label" data-i18n="card3.tag">BANKING · DATA SCIENCE</span>
+            <span class="work-arrow" aria-hidden="true">↗</span>
+          </a>
+          <div class="work-body">
+            <p class="work-desc" data-i18n="card3.desc">Coordinated Scrum for data science teams, redesigned PowerBI (-5% inquiries), and analyzed Python models (+21% client segmentation).</p>
+            <ul class="chips">
+              <li data-i18n="card3.l1">CRISP-DM methodology</li>
+              <li data-i18n="card3.l2">PowerBI Dashboards</li>
+              <li data-i18n="card3.l3">Credit scoring model automation</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
     </div>
-    <ul class="social-links">
-      <li><a href="https://www.linkedin.com/in/andres-rafael-tito/" target="_blank" rel="noopener">[ LINKEDIN ]</a></li>
-      <li><a href="https://www.instagram.com/andresrafa1/" target="_blank" rel="noopener">[ INSTAGRAM ]</a></li>
-      <li><a href="https://x.com/andresrafa1" target="_blank" rel="noopener">[ X ]</a></li>
-    </ul>
+  </section>
+
+  <!-- CONTACT · dark + gradient 01 -->
+  <section class="section dark contact" id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="label"><span data-i18n="nav.contact">Contact</span></span>
+      </div>
+      <h2 class="contact-heading reveal" data-i18n="contact.heading">Let’s start</h2>
+      <p class="body-lg reveal" data-i18n="contact.body">Send me an email, or DM me on social media.</p>
+      <a class="mail-link reveal" href="mailto:andres.111.art@gmail.com">andres.111.art@gmail.com <span aria-hidden="true">↗</span></a>
+      <ul class="social-links reveal">
+        <li><a href="https://www.linkedin.com/in/andres-rafael-tito/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+        <li><a href="https://www.instagram.com/andresrafa1/" target="_blank" rel="noopener">Instagram ↗</a></li>
+        <li><a href="https://x.com/andresrafa1" target="_blank" rel="noopener">X ↗</a></li>
+      </ul>
+    </div>
   </section>
 </main>
 
-
 <script src="js/i18n.js"></script>
 <script src="js/boot.js"></script>
-<script src="js/carousel.js"></script>
 <script src="js/main.js"></script>
+<script src="js/motion.js"></script>
 </body>
 </html>
