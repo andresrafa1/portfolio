@@ -1,28 +1,24 @@
 # Andrés Rafael — Portfolio
 
-Personal portfolio site. Retro-terminal / early-computer aesthetic: pixel
-headings (Silkscreen), monospace UI (IBM Plex Mono), CRT grid + scanline
-overlay, boot-sequence intro.
+Sitio estático (HTML, CSS y JS, sin build) con el sistema visual de Wallbit (Brandbook 2026).
 
-Plain HTML/CSS/JS, no build step, no framework.
+## Estructura
 
-## Structure
+- `index.html` — página y textos fijos en español
+- `js/content.js` — contenido editable: redes, tarjetas, eventos, galería, experiencia y textos en inglés
+- `js/main.js` — idioma ES/EN, galería y menú
+- `css/style.css` — estilos y tokens de marca
+- `assets/` — fotos, logos y fuentes
+- `vercel.json` — configuración de Vercel
 
-- `index.html` — page markup
-- `css/tokens.css` — design tokens (colors, fonts, spacing) as CSS custom properties
-- `css/style.css` — layout and components
-- `js/boot.js` — terminal boot-sequence intro (runs once per session)
-- `js/main.js` — nav active-section highlighting
-
-## Local development
+## Probar en local
 
 ```
-npm install
-npm run serve      # serves the site at http://localhost:8420
-npm run verify      # Playwright check: viewport overflow + screenshots
+npx serve .
 ```
 
-## Content TODO
+## Publicar en Vercel
 
-- [x] Replace the contact email placeholder in `index.html` (`#contact`)
-- [x] Replace the LinkedIn / Instagram / X placeholder links in `index.html` (`#contact`)
+1. Sube estos archivos a la raíz de tu repo en GitHub.
+2. En vercel.com/new importa el repo con Framework Preset "Other", Build Command vacío y Output Directory `.`.
+3. Deploy. Cada push a `main` vuelve a publicar solo.
