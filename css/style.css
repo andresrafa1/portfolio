@@ -67,6 +67,7 @@ p{margin:0}
 .social a{display:grid;place-items:center;width:46px;height:46px;border-radius:12px;border:1px solid var(--line);background:var(--card);transition:border-color .2s,background .2s}
 .social a:hover{border-color:rgba(175,214,240,.5);background:rgba(175,214,240,.08)}
 .social svg{width:18px;height:18px}
+.social a[aria-label="X"] svg{width:15px;height:15px}
 
 /* Wallbit */
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,5vw,4rem);align-items:center}

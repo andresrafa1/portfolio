@@ -3,13 +3,6 @@
 window.CONTENT = {
   email: 'andres.111.art@gmail.com',
 
-  social: [
-    { name: 'Email', url: 'mailto:andres.111.art@gmail.com?subject=Propuesta', icon: '<path d="M3 5h14v10H3z"/><path d="m3 5 7 6 7-6"/>' },
-    { name: 'LinkedIn', url: 'https://www.linkedin.com/in/andres-rafael-tito/', icon: '<rect x="3" y="3" width="14" height="14" rx="3"/><path d="M7 9v5M7 6.5v.01M10 14v-5M10 11.5c0-1.4 1-2.5 2.2-2.5S14 10 14 11.5V14"/>' },
-    { name: 'X', url: 'https://x.com/andresrafa1', icon: '<path d="M4 4l12 12M16 4 4 16"/>' },
-    { name: 'Instagram', url: 'https://www.instagram.com/andresrafa1/', icon: '<rect x="3" y="3" width="14" height="14" rx="4"/><circle cx="10" cy="10" r="3"/><path d="M14 6v.01"/>' },
-    { name: 'GitHub', url: 'https://github.com/andresrafa1', icon: '<path d="M7.5 16c-3 .9-3-1.5-4.2-1.8M12.5 17.5v-2.6c0-.8.1-1.2-.4-1.7 2.2-.3 4.4-1 4.4-4.6 0-1-.4-1.9-1-2.6.3-.8.2-1.7-.1-2.5 0 0-.8-.2-2.6 1a9 9 0 0 0-4.6 0C6.4 3.3 5.6 3.5 5.6 3.5c-.3.8-.4 1.7-.1 2.5-.7.7-1 1.6-1 2.6 0 3.6 2.2 4.3 4.4 4.6-.5.5-.5 1-.4 1.7v2.6"/>' }
-  ],
 
   how: [
     { es: ['Eventos y comunidad', 'Patrocinios, pitches, mentorías y workshops con la comunidad tech de Bolivia: AWS, Cursor, n8n, GDG.'],

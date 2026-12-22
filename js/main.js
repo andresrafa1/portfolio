@@ -10,11 +10,7 @@
   document.querySelectorAll('[data-i18n]').forEach((el) => { ES[el.dataset.i18n] = el.innerHTML; });
   document.querySelectorAll('[data-i18n-alt]').forEach((el) => { ES[el.dataset.i18nAlt] = el.alt; });
 
-  const icon = (p) => `<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
-  $('#social').innerHTML = C.social.map((s) => {
-    const ext = s.url.startsWith('http') ? ' target="_blank" rel="noopener"' : '';
-    return `<a href="${esc(s.url)}" aria-label="${esc(s.name)}" title="${esc(s.name)}"${ext}>${icon(s.icon)}</a>`;
-  }).join('');
+  // Los íconos de redes están en index.html (#social)
 
   const renderLists = () => {
     $('#how').innerHTML = C.how.map((h) => `<div><h3>${esc(h[lang][0])}</h3><p>${esc(h[lang][1])}</p></div>`).join('');
