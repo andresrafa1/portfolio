@@ -17,7 +17,7 @@
   }).join('');
 
   const renderLists = () => {
-    $('#how').innerHTML = C.how.map((h) => `<div><h4>${esc(h[lang][0])}</h4><p>${esc(h[lang][1])}</p></div>`).join('');
+    $('#how').innerHTML = C.how.map((h) => `<div><h3>${esc(h[lang][0])}</h3><p>${esc(h[lang][1])}</p></div>`).join('');
 
     $('#evs').innerHTML = C.events.map((e) => {
       const t = e[lang];

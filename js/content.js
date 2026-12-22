@@ -21,27 +21,26 @@ window.CONTENT = {
   ],
 
   events: [
-    { img: 'community.jpg',
+    { img: 'community.webp',
       es: { date: '29 de agosto, 2026', title: 'AWS Community Day Bolivia', body: 'Wallbit fue main sponsor del evento. Di un pitch sobre la solución de Wallbit frente a 800 asistentes.', alt: 'Equipo de Wallbit en AWS Community Day Bolivia', tags: ['Main sponsor', 'Pitch', '800 asistentes'] },
       en: { date: 'August 29, 2026', title: 'AWS Community Day Bolivia', body: 'Wallbit was the event’s main sponsor. I pitched Wallbit’s solution to 800 attendees.', alt: 'Wallbit team at AWS Community Day Bolivia', tags: ['Main sponsor', 'Pitch', '800 attendees'] } },
-    { img: 'mentoring.jpg',
+    { img: 'mentoring.webp',
       es: { date: '25 y 26 de julio, 2026', title: 'Cursor Buildathon Bolivia', body: 'Fui mentor y lideré el track Agents con la API y el MCP de Wallbit. Participaron 12 equipos, y el ganador del track usó la API y el MCP de Wallbit de punta a punta en su idea de startup.', alt: 'Mentoría con builders en sus laptops', tags: ['Mentor', 'Track Agents', '12 equipos'] },
       en: { date: 'July 25–26, 2026', title: 'Cursor Buildathon Bolivia', body: 'I mentored teams and led the Agents track built on Wallbit’s API and MCP. 12 teams took part, and the track winner used Wallbit’s API and MCP end to end in their startup idea.', alt: 'Mentoring builders at their laptops', tags: ['Mentor', 'Agents track', '12 teams'] } },
-    { img: 'workshop.jpg',
+    { img: 'workshop.webp',
       es: { date: 'Octubre, 2026 · Santa Cruz', title: 'n8n for Women Techmakers', body: 'Wallbit fue sponsor del workshop. Fui mentor de todos los equipos y cada uno salió con un flujo de n8n funcionando.', alt: 'Asistentes trabajando en el workshop de n8n', tags: ['Sponsor', 'Mentor', 'n8n'] },
       en: { date: 'October 2026 · Santa Cruz', title: 'n8n for Women Techmakers', body: 'Wallbit sponsored the workshop. I mentored every team, and each one left with a working n8n workflow.', alt: 'Attendees working during the n8n workshop', tags: ['Sponsor', 'Mentor', 'n8n'] } },
-    { img: 'talk.jpg',
+    { img: 'talk.webp',
       es: { date: 'Comunidad', title: 'Meetups y comunidades', body: 'Organizo un meetup mensual de tecnología y negocios, ayudé a organizar eventos con Python La Paz y participo en YAISlab, una sociedad de IA.', alt: 'Charla frente a una pantalla con la app de Wallbit', tags: ['Meetup mensual', 'Python La Paz', 'YAISlab'] },
       en: { date: 'Community', title: 'Meetups & communities', body: 'I run a monthly tech and business meetup, helped organize events with Python La Paz, and take part in YAISlab, an AI society.', alt: 'Talk in front of a screen showing the Wallbit app', tags: ['Monthly meetup', 'Python La Paz', 'YAISlab'] } }
   ],
 
   gallery: [
-    { img: 'podium.jpg', es: ['En escenario', 'Keynote de producto'], en: ['On stage', 'Product keynote'] },
-    { img: 'demo.jpg', es: ['Demo', 'Cuenta de inversiones en vivo'], en: ['Demo', 'Live investment account'] },
-    { img: 'profile.jpg', es: ['Charla', 'Fintech para remotos'], en: ['Talk', 'Fintech for remote workers'] },
-    { img: 'team.jpg', es: ['Equipo', 'La banda'], en: ['Team', 'The crew'] },
-    { img: 'remote.jpg', es: ['Remoto', 'Trabajando desde Bolivia'], en: ['Remote', 'Working from Bolivia'] },
-    { img: 'reading.jpg', es: ['Lectura', 'Café y estrategia'], en: ['Reading', 'Coffee & strategy'] }
+    { img: 'podium.webp', es: ['En escenario', 'Keynote de producto'], en: ['On stage', 'Product keynote'] },
+    { img: 'demo.webp', es: ['Demo', 'Cuenta de inversiones en vivo'], en: ['Demo', 'Live investment account'] },
+    { img: 'team.webp', es: ['Equipo', 'La banda'], en: ['Team', 'The crew'] },
+    { img: 'remote.webp', es: ['Remoto', 'Trabajando desde Bolivia'], en: ['Remote', 'Working from Bolivia'] },
+    { img: 'reading.webp', es: ['Lectura', 'Café y estrategia'], en: ['Reading', 'Coffee & strategy'] }
   ],
 
   jobs: [
