@@ -9,6 +9,7 @@
   // Guarda el español original de los textos fijos
   document.querySelectorAll('[data-i18n]').forEach((el) => { ES[el.dataset.i18n] = el.innerHTML; });
   document.querySelectorAll('[data-i18n-alt]').forEach((el) => { ES[el.dataset.i18nAlt] = el.alt; });
+  document.querySelectorAll('[data-i18n-label]').forEach((el) => { ES[el.dataset.i18nLabel] = el.getAttribute('aria-label'); });
 
   // Los íconos de redes están en index.html (#social)
 
@@ -48,6 +49,10 @@
     document.querySelectorAll('[data-i18n-alt]').forEach((el) => {
       const k = el.dataset.i18nAlt;
       el.alt = l === 'en' && C.en[k] ? C.en[k] : ES[k];
+    });
+    document.querySelectorAll('[data-i18n-label]').forEach((el) => {
+      const k = el.dataset.i18nLabel;
+      el.setAttribute('aria-label', l === 'en' && C.en[k] ? C.en[k] : ES[k]);
     });
     document.querySelectorAll('[data-lang]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.lang === l));
     renderLists();

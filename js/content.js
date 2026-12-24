@@ -89,6 +89,7 @@ window.CONTENT = {
   en: {
     skip: 'Skip to content',
     'nav.events': 'Events', 'nav.xp': 'Experience', 'nav.contact': 'Contact',
+    'nav.label': 'Main', 'lang.label': 'Language', 'menu.label': 'Menu',
     'hero.alt': 'Andrés Rafael giving a talk in a Wallbit t-shirt',
     'hero.role': 'Growth Manager at Wallbit (YC W23) in Bolivia.',
     'hero.cta': 'Let’s collaborate',
@@ -100,6 +101,7 @@ window.CONTENT = {
     'goal.h': 'My goals for 2027',
     'goal.p': 'More Bolivian professionals who work abroad getting paid, spending and investing with Wallbit, and more companies paying their contractors with Wallbit Payroll. I want to keep growing the country’s tech community with events that leave attendees with something concrete.',
     'ev.h': 'Events & community', 'gal.h': 'In action', 'xp.h': 'Experience',
+    'gal.label': 'Photo gallery', 'gal.prev': 'Previous', 'gal.next': 'Next',
     'ct.h': 'Let’s talk', 'ct.p': 'If you run an event, your company pays contractors abroad, or you want Wallbit in your community, write to me.',
     'ct.cta': 'Send an email <span aria-hidden="true">↗</span>', 'ct.hint': 'Use the subject “Propuesta”', ft: 'Bolivia'
   }
